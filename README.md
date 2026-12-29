@@ -11,5 +11,7 @@ A simple console program made while learning Java.
 Class, object, constructor, inheritance
 
 ## How to run
+```
 javac User.java
 java User
+```
